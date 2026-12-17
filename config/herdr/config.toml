@@ -82,6 +82,12 @@ command = "hunk.diff.worktree-tab"
 # across restarts).
 resume_agents_on_restore = true
 
+[ui]
+# Title Herdr writes to the outer terminal (shown in Ghostty's title/tab bar).
+# Tokens: {hostname}, {workspace}, {tab}, {pane}, {terminal_title}.
+# Note: {workspace} stays at the directory where the workspace was created.
+window_title = "{workspace} / {tab}"
+
 [ui.toast]
 delivery = "system"
 
