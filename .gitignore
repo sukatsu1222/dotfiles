@@ -10,6 +10,9 @@
 .zcompdump*
 .zcompcache/
 
+# machine-local zsh settings (sourced at the end of .zshrc)
+config/zsh/local.zsh
+
 # zim zsh framework
 .zim/
 

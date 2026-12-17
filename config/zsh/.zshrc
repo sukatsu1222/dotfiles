@@ -153,6 +153,10 @@ if (( ${+commands[zoxide]} )); then
   eval "$(zoxide init zsh)"
 fi
 
+# Load machine-local settings (not tracked by git; see .gitignore).
+# Sourced last so that it can override anything defined above.
+[[ -s ${ZDOTDIR}/local.zsh ]] && source ${ZDOTDIR}/local.zsh
+
 if (( ${+commands[zprof]} )); then
   zprof | less
 fi
