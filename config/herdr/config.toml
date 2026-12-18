@@ -16,6 +16,10 @@ panel_bg = "reset"
 # tmux.conf pins `set -g default-shell /bin/zsh`.
 default_shell = "/bin/zsh"
 
+# Start new panes with a login shell to ensure shell initialization files
+# (e.g., ~/.zprofile) are loaded and mise is properly activated.
+shell_mode = "login"
+
 # tmux.conf always opens new panes/windows in the current pane's path
 # (`-c "#{pane_current_path}"`); "follow" is herdr's equivalent (also its default,
 # set explicitly here to keep the intent documented).
@@ -63,19 +67,6 @@ command = "herdr-file-viewer.open-file-viewer"
 key = "prefix+shift+f"  # file viewer in its own tab
 type = "plugin_action"
 command = "herdr-file-viewer.open-file-viewer-tab"
-
-# hunk.diff — Hunk diff review of the working tree. prefix+v / prefix+shift+v
-# are free (split_vertical was remapped to prefix+d), so this leaves the default
-# focus_pane_left = prefix+h intact.
-[[keys.command]]
-key = "prefix+v"        # working-tree diff in a split
-type = "plugin_action"
-command = "hunk.diff.worktree-split"
-
-[[keys.command]]
-key = "prefix+shift+v"  # working-tree diff in its own tab
-type = "plugin_action"
-command = "hunk.diff.worktree-tab"
 
 [session]
 # Mirrors tmux-resurrect + tmux-continuum (auto-save and restore sessions
