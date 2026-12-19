@@ -20,7 +20,10 @@
 	log = hunk pager
 [diff]
 	tool = hunk
+	colorMoved = default
 [difftool "hunk"]
 	cmd = hunk difftool "$LOCAL" "$REMOTE" "$MERGED"
 [difftool]
 	prompt = false
+[merge]
+	conflictstyle = diff3
