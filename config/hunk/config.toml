@@ -1,12 +1,24 @@
 # hunk configuration
-# ~/.config/hunk is symlinked to this directory. Only config.toml is tracked;
-# hunk's machine-local state.json here is gitignored (see .gitignore).
+# ~/.config/hunk is symlinked to this directory. Only config.toml is tracked
+# (see .gitignore); hunk keeps its state in ~/.local/state/hunk/state.json.
+# Reference: https://hunk.dev/docs/reference/config/
+
+# Shared settings must stay above every [table] header.
 
 # Dracula theme, matching config/herdr/config.toml ([theme] name = "dracula")
 # and the terminal. "dracula" is a built-in theme id ("dracula-soft" also
-# exists). hunk also accepts the table form: theme = { name = "dracula" }.
+# exists).
 theme = "dracula"
 
 # Let the terminal background show through, matching Ghostty transparency and
 # herdr's panel_bg = "reset". Equivalent to the --transparent-bg flag.
 transparent_background = true
+
+# Repository reviews (`hunk diff`): reload automatically when the working tree
+# changes, so agent edits show up live.
+[vcs]
+watch = true
+
+# Remove Help -> Send feedback and `hunk feedback`.
+[feedback]
+enabled = false

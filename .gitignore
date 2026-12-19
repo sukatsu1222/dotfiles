@@ -75,7 +75,7 @@ config/herdr/*
 #================================================
 
 # Ignore everything in config/hunk/ except the config file
-# (hunk writes machine-local state.json here)
+# (hunk may write extensions/ or legacy state.json here)
 config/hunk/*
 !config/hunk/config.toml
 
