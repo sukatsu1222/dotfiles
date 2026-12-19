@@ -79,3 +79,13 @@ config/herdr/*
 config/hunk/*
 !config/hunk/config.toml
 
+
+#================================================
+# Zed
+#================================================
+
+# Ignore everything in config/zed/ except the settings and keymap files
+# (Zed writes settings_backup.json and the prompt library DB here)
+config/zed/*
+!config/zed/settings.json
+!config/zed/keymap.json

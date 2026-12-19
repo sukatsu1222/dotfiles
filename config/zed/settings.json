@@ -1,0 +1,38 @@
+{
+
+  "cli_default_open_behavior": "new_window",
+  "terminal": {
+    "copy_on_select": true
+  },
+  "agent_servers": {
+    "claude-acp": {
+      "type": "registry"
+    }
+  },
+  "bottom_dock_layout": "right_aligned",
+  "git_panel": {
+    "default_width": 360.0,
+    "dock": "right"
+  },
+  "collaboration_panel": {
+    "button": false
+  },
+  "project_panel": {
+    "default_width": 300.0,
+    "dock": "left"
+  },
+  "status_bar": {
+    "line_endings_button": true
+  },
+  "mermaid_font_family": "UDEV Gothic 35JPDOC",
+  "markdown_preview": {
+    "code_font_family": "HackGen Console NF",
+    "font_family": "UDEV Gothic 35JPDOC"
+  },
+  "agent_buffer_font_size": 18.0,
+  "agent_buffer_font_family": "HackGen Console NF",
+  "buffer_font_size": 16.0,
+  "buffer_font_family": "HackGen Console NF",
+  "icon_theme": "Material Icon Theme",
+  "theme": "Dracula Solid"
+}

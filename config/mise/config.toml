@@ -40,6 +40,7 @@ zoxide = "latest"
 "~/.config/nvim"      = "../nvim"
 "~/.config/tmux"      = "../tmux"
 "~/.config/yazi"      = "../yazi"
+"~/.config/zed"       = "../zed"
 "~/.config/zsh"       = "../zsh"
 
 # Machine-local caches (gitignored). Target the real repo path (~/.dotfiles/...)
